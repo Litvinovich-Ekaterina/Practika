@@ -1,0 +1,141 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif; 
+    line-height: 1.6;
+    background-color: #e6e6fa;
+    color: #4a4a4a;
+}
+
+header {
+    background-color: #8a2be2;
+    color: #fff;
+    padding: 1.5rem 0;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#task-form {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+#task-form label {
+    margin-bottom: 0.5rem;
+    color: #663399;
+}
+
+#task-form input[type="text"],
+#task-form textarea {
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 2px solid #d8bfd8;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#task-form input[type="text"]:focus,
+#task-form textarea:focus {
+    outline: none;
+    border-color: #ba55d3;
+    box-shadow: 0 0 5px rgba(186, 85, 211, 0.5);
+}
+
+#task-form button {
+    background-color: #9370db;
+    color: #fff;
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem; 
+    transition: background-color 0.2s ease;
+}
+
+#task-form button:hover {
+    background-color: #7b68ee;
+}
+
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+#task-list li {
+    background-color: #f9f0ff;
+    border: 1px solid #d8bfd8;
+    margin-bottom: 0.75rem;
+    padding: 1rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#task-list li div {
+    flex-grow: 1;
+}
+
+#task-list li h3 {
+    color: #551a8b;
+    margin-bottom: 0.25rem;
+}
+
+#task-list li p {
+    color: #777;
+}
+
+#task-list li button {
+    background-color: #dc143c;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 0.8rem;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+#task-list li button:hover {
+    background-color: #b22222;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 1rem;
+    }
+
+    #task-form {
+        margin-bottom: 1rem;
+    }
+
+    #task-form input[type="text"],
+    #task-form textarea {
+        margin-bottom: 0.75rem;
+    }
+
+    #task-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #task-list li button {
+        margin-top: 0.5rem;
+    }
+}

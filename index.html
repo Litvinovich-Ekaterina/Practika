@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ежедневник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Мои планы на день</h1>
+    </header>
+    <main>
+        <form id="task-form">
+            <label for="task-title">Название задачи:</label>
+            <input type="text" id="task-title" name="task-title" required>
+            <label for="task-description">Описание:</label>
+            <textarea id="task-description" name="task-description"></textarea>
+            <button type="submit">Добавить</button>
+        </form>
+        <ul id="task-list"></ul>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
